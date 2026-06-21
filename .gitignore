@@ -1,0 +1,4 @@
+*.pcap
+*.cap
+*.tmp
+.DS_Store
